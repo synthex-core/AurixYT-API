@@ -1,0 +1,5 @@
+fastapi
+uvicorn[standard]
+aiohttp[speedups]
+yt-dlp[default]
+python-dotenv
